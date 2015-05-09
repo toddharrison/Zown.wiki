@@ -133,3 +133,35 @@ Add players or groups with the ability to use and modify the zown properties and
 Add players or groups that can access and use the zown area.
 * Permission: `zown.zown.player.member`
 * Command: `/zown member <zown name> add/remove <playername>`
+
+## Zown SubGroup Exception Commands
+Add all exception permissions using `zown.zown.exception.*` and DENY individually or ALLOW by adding each individually. Exceptions are considered a more advanced setting that allow for very fine grained control by removing or adding individual items from the build and interact flags.
+
+**NOTE:** These can be entered from the back end but command structure isn’t implemented yet.
+
+> ### exception build
+> List individual blocks/entities that non-members of zowns can or cannot place depending on the flag setting for > “build”. Player access to set exceptions of this type is determined by flag access to “build”.
+> * Permission:	`zown.zown.exception.build`
+> * Command:	`/zown exception build <zown> <block | entity> minecraft:<name>`
+
+> ### exception interact
+> List individual blocks/entities that non-members of zowns can or cannot interact with depending on the flag setting for “interact”. Player access to set exceptions of this type is determined by flag access to “interact”.
+> * Permission:	`zown.zown.exception.interact`
+> * Command:	`/zown exception interact <zown> <block | entity> minecraft:<name>`
+
+> ### exception playerenter
+> List of players or groups that are not allowed to enter the zown.
+> * Permission:	`zown.zown.exception.playerenter`
+> * Command:	`/zown exception playerenter <zown> <player name | group name>`
+
+#### Shortcodes:
+Shortcut groups for exceptions that allow entry of many different “like” items at one time.
+> * Door (doors, gates, trap doors)
+> * Redstone (buttons, plates, levers, repeaters, comparators)
+> * Container (chests, hoppers, stoves, dispensers, droppers, jukebox, armor stands, brewing stand, beacon)
+> * Utility (workbench, bed, cauldron, note block, enchantment table, daylight sensor, anvil)
+* minecraft:vehicles (minecarts and all variants, boats)
+> * Hanging (painting, item frame, banners, signs)
+> * Living (players/pets (future trade options here), hostile mobs, animals, villagers)
+> * Other?: tnt, cake, crops, flower pot, tripwire hook
+
