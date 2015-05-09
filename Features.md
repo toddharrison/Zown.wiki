@@ -23,8 +23,10 @@
   * Server administrators can control which flags a zown owner can modify on their zowns.
 * Plugin API
   * The zown plugin API provides programmatic access to all of the features of zown.
-  * Additional features and support are planned.
-
+  * Add-on development supported and encouraged. Requests for needed hooks will be supported.
+* User Support
+  * Additional features are already planned, documented and in development.
+  * Full user support for issues and feature requests.
 
 > * Wand Tool: (Planned Feature)
 >    An optional tool to use for information, creation and editing of zown data.
