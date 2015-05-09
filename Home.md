@@ -3,3 +3,5 @@ Zown is designed to be a world management system that allows server administrato
 > Zown is currently in beta development and not yet ready for live environments. Although it should be unlikely at this point, development requirements could make database structure modifications necessary. Should the need arise release documentation will outline these modifications.
 
 > Line items marked like this are pending features planned for future releases.
+
+[Features](features)
