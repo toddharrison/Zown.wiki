@@ -52,14 +52,14 @@ For generic access to all standard zown area commands:
 
 Or add individual subgroup commands:
 
-`/groupmod permission add <player group name> zown.zown.info`
-`/groupmod permission add <player group name> zown.zown.list`
-`/groupmod permission add <player group name> zown.zown.show`
-`/groupmod permission add <player group name> zown.zown.flag`
-`/groupmod permission add <player group name> zown.zown.message`
-`/groupmod permission add <player group name> zown.zown.player.*`
-`/groupmod permission add <player group name> zown.zown.manage.*`
-`/groupmod permission add <player group name> zown.zown.exception.*`
+    `/groupmod permission add <player group name> zown.zown.info`
+    `/groupmod permission add <player group name> zown.zown.list`
+    `/groupmod permission add <player group name> zown.zown.show`
+    `/groupmod permission add <player group name> zown.zown.flag`
+    `/groupmod permission add <player group name> zown.zown.message`
+    `/groupmod permission add <player group name> zown.zown.player.*`
+    `/groupmod permission add <player group name> zown.zown.manage.*`
+    `/groupmod permission add <player group name> zown.zown.exception.*`
 
 And remove one specific permission as shown below:
 
