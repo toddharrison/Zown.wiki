@@ -1,7 +1,6 @@
 * Region Definitions
-  * Regions in Zown are called "zowns" (for **z**one **own**ership) and may be either global or defined by absolute x, y, and z coordinates.
+  * Regions in Zown are called "zowns" (for **z**one **own**ership) and may be either global or defined by absolute x, y, and z inclusive block coordinates.
   * Zowns specify a unique name (per world and domain).
-  * Zowns are defined by inclusive block coordinates (integer locations).
   * On startup, a global zown is created automatically for each world that is loaded.
   * Zowns can define owners and members.
   * Zowns have welcome and farewell messages.
