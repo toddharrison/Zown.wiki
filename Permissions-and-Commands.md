@@ -41,7 +41,7 @@ Allows admins to place command restrictions that only apply when in the zown
 > * Command:	TBD
 
 ## Zown Group Commands
-Add all zown and zown subgroup permissions using `zown.zown.*` and DENY individually or ALLOW by adding each individually.
+To allow all permissions in this group use: `zown.zown.*`
 
 ### list
 List of zowns the specified player is a member of. No designated player defaults to the requester. Currently lists all server zowns with no player filter.
@@ -101,7 +101,7 @@ The message players receive when entering / leaving the zown or when they try to
 * Command:	`/zown message <zown> <welcome | farewell | restrictentry> "<message>"`
 
 ## Zown SubGroup Management Commands
-Add all management permissions using `zown.zown.management.*` and DENY individually or ALLOW by adding each individually. 
+To allow all permissions in this group use: `zown.zown.management.*`
 
 ### create
 Creates a new zown with the given name using the current selection points from the wand or the points specified. Zown properties will be assigned based on the default template assigned in the zown.cfg config file. Alternate templates can be designated by zown administrators.
@@ -130,7 +130,7 @@ Modifies the existing xyz coordinates of the named zown to the newly specified c
 * Command:	`/zown editpoints <zown name> <new x1 y1 z1 x2 y2 z2>`
 
 ## Zown SubGroup Player Commands
-Add all player permissions using `zown.zown.player.*` and DENY individually or ALLOW by adding each individually. 
+To allow all permissions in this group use: `zown.zown.player.*` 
 **Note:** Players must currently be online to be added and adding groups is not yet supported functionality.
 
 ### owner
@@ -144,7 +144,9 @@ Add players or groups that can access and use the zown area.
 * Command: `/zown member <zown name> add/remove <playername>`
 
 ## Zown SubGroup Exception Commands
-Add all exception permissions using `zown.zown.exception.*` and DENY individually or ALLOW by adding each individually. Exceptions are considered a more advanced setting that allow for very fine grained control by removing or adding individual items from the build and interact flags.
+To allow all permissions in this group use: `zown.zown.exception.*` 
+
+Exceptions are considered a more advanced setting that allow for very fine grained control by removing or adding individual items from the build and interact flags.
 
 **NOTE:** These can be entered from the back end but command structure isn’t implemented yet.
 
@@ -176,7 +178,8 @@ Shortcut groups for exceptions that allow entry of many different “like” ite
 > * Other?: tnt, cake, crops, flower pot, tripwire hook
 
 ## Template Group Commands
-Add all template permissions using `zown.template.*` and DENY individually or ALLOW by adding each individually.
+To allow all permissions in this group use: `zown.template.*`
+
 Templates only save flags, exceptions and command restrictions.
 
 ### template list
@@ -250,7 +253,9 @@ Allows admins to place command restrictions that only apply when in the zown
 > * Command:	`/zown template assigned <template name>`
 
 ## Wand Group Commands
-Add all wand commands using `zown.wand.*` and DENY individually or ALLOW by adding each individually. By default the wand is in the off mode and will return to the off mode when the user logs off. ( or after a set time?)
+To allow all permissions in this group use: `zown.wand.*` 
+
+By default the wand is in the off mode and will return to the off mode when the user logs off. ( or after a set time?)
 
 > ### wand info
 > Sets the wand to use the info command to show info on for the zown of a block that is tapped.
