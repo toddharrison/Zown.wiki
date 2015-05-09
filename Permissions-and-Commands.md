@@ -18,7 +18,9 @@ The following permissions provide varying levels of administrator overrides wher
 * `zown.*`: Complete access to all zown commands, and ability to modify and override of all restrictions to edit or access established zowns.
 
 ## Admin Group Commands
-Add all admin command permissions using `zown.admin.*` and DENY individually or ALLOW by adding each individually.
+To allow all permissions in this group use:  `zown.admin.*`
+To make individual exceptions to the global permission use zown.permission:false
+Otherwise add each permission individually
 
 ### flagaccess
 Allows the admin to set the flags owners should have access to modifying on the zown.
