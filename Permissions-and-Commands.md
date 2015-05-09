@@ -166,3 +166,76 @@ Shortcut groups for exceptions that allow entry of many different “like” ite
 > * Living (players/pets (future trade options here), hostile mobs, animals, villagers)
 > * Other?: tnt, cake, crops, flower pot, tripwire hook
 
+## Template Group Commands
+Add all template permissions using `zown.template.*` and DENY individually or ALLOW by adding each individually.
+Templates only save flags, exceptions and command restrictions.
+
+### template list
+Will show a list of defined templates
+* Permission:	`zown.template.list`
+* Command:	`/zown template list`
+
+### template info
+Will show the flag settings for the specified template
+* Permission:	`zown.template.info`
+* Command:	`/zown template info <template name>`
+
+### template create
+Creates a new blank template with the designated name.
+* Permission: 	`zown.template.create`
+* Command: 	`/zown template create <template name>`
+
+> ### template copy
+> Creates a new template by copying an existing template or zown settings. Created from default if not specified.
+> * Permission:	`/zown.template.copy`
+> * Command:	`/zown template copy <zown | template> <name> <newTemplateName>`
+
+### template apply
+Assigns the designated template to the specified zown
+* Permission: 	`zown.template.apply`
+* Command: 	`/zown template apply <zown name> <template name>`
+
+### template rename
+Rename an existing template
+* Permission: 	`zown.template.rename`
+* Command: 	`/zown template rename <template name> <new template name>`
+
+### template delete
+Deletes the named template. Zowns with the template assigned are set to null template.
+* Permission:	`zown.template.delete`
+* Command:	`/zown template delete <template>`
+
+### template flag
+Flags are settings that usually influence a non-members ability to modify or interact within the zown including mob interactions. See the zown flag subgroup for the list of individual flags.
+* Permission: 	`zown.template.flag`
+* Command: 	`/zown template flag <template> <flag>:<allow | deny>`
+
+### template flagaccess
+Allows the admin to set the flags owners should have access to modifying on the zown.
+* Permission:	`zown.template.flagaccess`
+* Command:	`/zown template flagaccess <template> <add | remove> <flag>`
+
+### template restrictcommand
+Allows admins to place command restrictions that only apply when in the zown
+* Permission:	`zown.template.restrictcommand`
+* Command:	`/zown template restrictcommand <template> /<command>`
+
+> ### template exception build
+> List individual blocks/entities that non-members of zowns can or cannot place depending on the flag setting for “build”. Player access to set exceptions of this type is determined by flag access to “build”.
+> * Permission:	`zown.template.exception.build`
+> * Command:	`/zown template exception build <template> <block | entity> minecraft:<name>`
+
+> ### template exception interact
+> List individual blocks/entities that non-members of zowns can or cannot interact with depending on the flag setting for “interact”. Player access to set exceptions of this type is determined by flag access to “interact”.
+> * Permission:	`zown.template.exception.interact`
+> * Command:	`/zown template exception interact <template> <block | entity> minecraft:<name>`
+
+> ### template exception playerenter
+> List of players or groups that are not allowed to enter the zown.
+> * Permission:	`zown.template.exception.playerenter`
+> * Command:	`/zown template exception playerenter <zown> <player name | group name>`
+
+> ### template assigned
+> Produces a list of zowns assigned the designated template.
+> * Permission: 	`zown.template.assigned`
+> * Command:	`/zown template assigned <template name>`
