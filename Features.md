@@ -1,12 +1,31 @@
- * Parent/Child Hierarchy:
-   The world itself is the master parent.
- * Wand Tool: (Planned Feature)
-   An optional tool to use for information, creation and editing of zown data.
- * Managed Player Access:
-   Administrators can add or remove access to world building and interactions all the way down to command restrictions.
- * Multi-World and Domain:
-   Datasource stores world and domain configurations
- * Zown Templates:
-   Create and apply frequently used settings to a template that can easily be applied to a new zown. Apply a default template that players will automatically be assigned with the settings you want them to start with to reduce administrative headaches.
- * API for plugin expansion:
-   Including membership permissions, adding flags, environmental controls….
+* Region Definitions
+  * Regions in Zown are called "zowns" (for **z**one **own**ership) and may be either global or defined by absolute x, y, and z coordinates.
+  * Zowns specify a unique name (per world and domain).
+  * Zowns are defined by inclusive block coordinates (integer locations).
+  * On startup, a global zown is created automatically for each world that is loaded.
+  * Zowns can define owners and members.
+  * Zowns have welcome and farewell messages.
+* Zown Hierarchy
+  * Zowns can contain other zowns, but zowns may not overlap each other.
+  * The lowest-level child zown determines the configuration for a location in the world.
+* Template Definitions
+  * Configuration of a zown is inherited from a template definition.
+  * Templates are optional and a zown does not have to use one at all.
+  * Templates may be overridden by a zown, which will copy all of the configuration into the zown first.
+  * Templates optimize the use of memory on the server when they're not overridden.
+* Multi-world Support
+  * Each world and domain gets it's own global zown automatically.
+  * Zown names are localized to a specific world and domain and can be reused in different worlds.
+* Configuration Flags
+  * Flags, which determine permissions within a zown, can be set on a zown specifically or defined in a common template.
+  * In addition to the flags provided by zown, custom flags may be defined and referenced by other plugins.
+  * Flags control things like build permissions, explosions, mob / animal zown entry, etc.
+* Zown Ownership Permissions
+  * Server administrators can control which flags a zown owner can modify on their zowns.
+* Plugin API
+  * The zown plugin API provides programmatic access to all of the features of zown.
+  * Additional features and support are planned.
+
+
+> * Wand Tool: (Planned Feature)
+>    An optional tool to use for information, creation and editing of zown data.
