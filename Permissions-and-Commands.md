@@ -1,5 +1,10 @@
 **Note:** Commands entered from the console typically require an additional `<world_DOMAIN>` designator inserted before the `<zown name>` designation. Templates are the exception since they are universal.
 
+* [Permission List](permission list)
+* [Command List](command list)
+
+-----
+
 * [Super Override Permissions](#super-override-permissions)
 * [Admin Group Commands](#admin-group-commands)
 * [Zown Group Commands](#zown-group-commands)
