@@ -10,7 +10,7 @@
 * Template Definitions
   * Configuration of a zown is inherited from a template definition.
   * Templates are optional and a zown does not have to use one at all.
-  * Templates may be overridden by a zown, which will copy all of the configuration into the zown first.
+  * Zown customizations can over-ride their templates, which will transfer all of the template configuration into the zown first.
   * Templates optimize the use of memory on the server when they're not overridden.
 * Multi-world Support
   * Each world and domain gets it's own global zown automatically.
