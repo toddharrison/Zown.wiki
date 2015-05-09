@@ -24,6 +24,13 @@ Zown is not currently hosted anywhere, so you will have to manually add it to yo
 
 The template manager lets you manage and retrieve the templates that exist in Zown. Templates are universal and span all worlds, and their names must be unique.
 
+* `Collection<? extends ITemplate> getTemplates();` Get a Collection of all of the registered Templates in this manager.
+* `ITemplate getTemplate(String name);` Get a Template by name that is registered in this manager.
+* `ITemplate createTemplate(String name);` Creates a new Template in this manager.
+* `boolean removeTemplate(String name);` Removes a Template from this manager.
+* `boolean renameTemplate(String oldName, String newName);` Renames a Template in this manager.
+* `boolean saveTemplateConfiguration(String name);` Saves a Template to the database. This can be used to persist configuration changes.
+
 ### Zown Manager
 `ZownPlugin.getZownManager()`
 
