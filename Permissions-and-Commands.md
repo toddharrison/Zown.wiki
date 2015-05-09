@@ -82,3 +82,17 @@ Sets a new name for the specified zown
 Modifies the existing xyz coordinates of the named zown to the newly specified coordinates
 * Permission:	`zown.zown.editpoints`
 * Command:	`/zown editpoints <zown name> <new x1 y1 z1 x2 y2 z2>`
+
+## Zown SubGroup Player
+Add all player permissions using `zown.zown.player.*` and DENY individually or ALLOW by adding each individually. 
+**Note:** Players must currently be online to be added and adding groups is not yet supported functionality.
+
+### owner
+Add players or groups with the ability to use and modify the zown properties and roles. (Caution! This includes delete and removing other owners!)
+* Permission: `zown.zown.player.owner`
+* Command: `/zown owner <zown name> add/remove <playername>`
+
+### member
+Add players or groups that can access and use the zown area.
+* Permission: `zown.zown.player.member`
+* Command: `/zown member <zown name> add/remove <playername>`
