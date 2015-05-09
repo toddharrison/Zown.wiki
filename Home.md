@@ -4,4 +4,4 @@ Zown is designed to be a world management system that allows server administrato
 
 > Line items marked like this are pending features planned for future releases.
 
-[Features](features)
+* [Features](features)
