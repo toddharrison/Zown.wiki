@@ -52,14 +52,14 @@ For generic access to all standard zown area commands:
 
 Or add individual subgroup commands:
 
-    `/groupmod permission add <player group name> zown.zown.info`
-    `/groupmod permission add <player group name> zown.zown.list`
-    `/groupmod permission add <player group name> zown.zown.show`
-    `/groupmod permission add <player group name> zown.zown.flag`
-    `/groupmod permission add <player group name> zown.zown.message`
-    `/groupmod permission add <player group name> zown.zown.player.*`
-    `/groupmod permission add <player group name> zown.zown.manage.*`
-    `/groupmod permission add <player group name> zown.zown.exception.*`
+    /groupmod permission add <player group name> zown.zown.info
+    /groupmod permission add <player group name> zown.zown.list
+    /groupmod permission add <player group name> zown.zown.show
+    /groupmod permission add <player group name> zown.zown.flag
+    /groupmod permission add <player group name> zown.zown.message
+    /groupmod permission add <player group name> zown.zown.player.*
+    /groupmod permission add <player group name> zown.zown.manage.*
+    /groupmod permission add <player group name> zown.zown.exception.*
 
 And remove one specific permission as shown below:
 
@@ -102,8 +102,8 @@ After you have added or modified the flags to your liking, decide what flags you
 
 **IMPORTANT!** Remember once you’ve configured your player template, you might want to make it the default template in the Zown.cfg configuration file. Doing this will ensure that the template is automatically applied to any newly created zown. Operators can easily override this feature when creating their zowns by declaring the template they wish to use or changing/removing it afterwards.
 
-`/zown template apply <zown name> <template name>`
-`/zown template apply MyNewZown admintemplate`
+    /zown template apply <zown name> <template name>
+    /zown template apply MyNewZown admintemplate
 
 Applying a template will overwrite any existing configuration on the zown.
 
@@ -115,8 +115,8 @@ Zown can be customized to fit many specialized situations with a little extra ef
 
 Using exceptions will require a little wider understanding of minecraft designations for what are considered blocks, entities and the syntax for each (minecraft:lever). Depending on the type of exception, you would use one of the following commands:
 
-`/zown tbd`
-`/zown tbd`
+    /zown tbd
+    /zown tbd
 
 **Note:** for certain groups of items zown provides a “shortcode” method of entry. For example, instead of entering every type of minecart (minecart with tnt, chest, etc) you could simply enter minecraft:vehicle which would include all minecarts and boats. Each item will be designated separately in the database, so if you didn’t want to include boats, you could go into the database and simply remove minecraft:boat from the exceptions list.
 
@@ -127,36 +127,5 @@ If additional users need access to a zown they can be given two different levels
 
 To add or remove an owner or member:
 
-`/zown owner add/remove ownerName`
-`/zown member add/remove memberName`
-
-
-# Zown Player Tutorial
-
-Creating a Zown:
-**MISSING FEATURE NOTE:** At this time, creating a zown is a manual process but future implementations will automate this more.
-
-You may want to first mark two opposite (diagonal) corners with blocks to make it easy to visualize the area you want to set up as the zown. Make note of the x y z coordinates for each of these points. Note: If the new zown will extend top to bottom vertically, use 0 and 255 for the y coordinate. Otherwise, you will need to know the max and min height for the zown y coordinate. Now you can enter the command to create your new zown like this:
-
-`/zown create (name of your zown) (first point x y z) (second point x y z)`
-`/zown create MyNewZown 87 0 -315 120 255 -290`
-
-## Configuring a Zown
-It’s likely your server admin has designated the default values for player zowns. They may have given you the freedom to toggle some of the flags on the zown. Start by checking to see what zown configurations your new zown already has by doing a zown info command:
-
-`/zown info zownName`
-
-If there are flags you want to modify use the following command:
-
-`/zown flag <zownName> <flag>:allow/deny`
-
-Example: `/zown flag myNewZown animalinteract:deny`
-
-If you have been given access to modify messages, you can add a welcome or farewell message for your zown with the following command:
-
-`/zown message welcome MyNewZown “You have entered the secret lair of the dark one! Beware!”`
-
-You may also have access to add other players to your zown, either as owners with permissions matching your own, or as members that can use the zown but not make changes to how the zown is configured.
-
-`/zown owner <add | remove> <playerName>`
-`/zown member <add | remove> <playerName>`
+    /zown owner add/remove ownerName
+    /zown member add/remove memberName
