@@ -44,6 +44,8 @@ Allows admins to place command restrictions that only apply when in the zown
 > * Permission:	`zown.admin.limit.size`
 > * Command:	TBD
 
+-----
+
 ## Zown Group Commands
 To allow all permissions in this group use: `zown.zown.*`
 
@@ -104,6 +106,8 @@ The message players receive when entering / leaving the zown or when they try to
 * Permission:	`zown.zown.message`
 * Command:	`/zown message <zown> <welcome | farewell | restrictentry> "<message>"`
 
+-----
+
 ## Zown SubGroup Management Commands
 To allow all permissions in this group use: `zown.zown.management.*`
 
@@ -133,6 +137,8 @@ Modifies the existing xyz coordinates of the named zown to the newly specified c
 * Permission:	`zown.zown.editpoints`
 * Command:	`/zown editpoints <zown name> <new x1 y1 z1 x2 y2 z2>`
 
+-----
+
 ## Zown SubGroup Player Commands
 To allow all permissions in this group use: `zown.zown.player.*` 
 
@@ -147,6 +153,8 @@ Add players or groups with the ability to use and modify the zown properties and
 Add players or groups that can access and use the zown area.
 * Permission: `zown.zown.player.member`
 * Command: `/zown member <zown name> add/remove <playername>`
+
+-----
 
 ## Zown SubGroup Exception Commands
 To allow all permissions in this group use: `zown.zown.exception.*` 
@@ -181,6 +189,8 @@ Shortcut groups for exceptions that allow entry of many different “like” ite
 > * Hanging (painting, item frame, banners, signs)
 > * Living (players/pets (future trade options here), hostile mobs, animals, villagers)
 > * Other?: tnt, cake, crops, flower pot, tripwire hook
+
+-----
 
 ## Template Group Commands
 To allow all permissions in this group use: `zown.template.*`
@@ -256,6 +266,8 @@ Allows admins to place command restrictions that only apply when in the zown
 > Produces a list of zowns assigned the designated template.
 > * Permission: 	`zown.template.assigned`
 > * Command:	`/zown template assigned <template name>`
+
+-----
 
 ## Wand Group Commands
 To allow all permissions in this group use: `zown.wand.*` 
