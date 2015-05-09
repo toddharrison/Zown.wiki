@@ -64,12 +64,12 @@ The zown manager lets you manage and retrieve the zowns that exist in a particul
 * `Tree<? extends IZown> getZown(World world, String name);` Gets the named Tree of Zowns for the specified World.
 * `Tree<? extends IZown> getZown(Location location);` Gets the Tree of Zowns for the specified Location.
 * `Tree<? extends IZown> createZown(World world, String name, ITemplate template, Point p1, Point p2);` Create a new Zown.
-  * `Tree<? extends IZown> createZown(World world, String name, ITemplate template, Point p1, Point p2, Player player);`
+* `Tree<? extends IZown> createZown(World world, String name, ITemplate template, Point p1, Point p2, Player player);`  Create a new Zown with the context of Player.
 * `boolean removeZown(World world, String name);` Remove the named Zown and it's children Zowns from the specified World.
-  * `boolean removeZown(World world, String name, Player player);`
+* `boolean removeZown(World world, String name, Player player);` Remove the named Zown and it's children Zowns from the specified World with the context of Player.
 * `boolean renameZown(World world, String oldName, String newName);` Rename the specified Zown in the specified World.
-  * `boolean renameZown(World world, String oldName, String newName, Player player);`
+* `boolean renameZown(World world, String oldName, String newName, Player player);` Rename the specified Zown in the specified World with the context of Player.
 * `boolean resizeZown(World world, String name, Point p1, Point p2);` Resize the specified Zown to the new bounding Points.
-  * `boolean resizeZown(World world, String name, Point p1, Point p2, Player player);`
+* `boolean resizeZown(World world, String name, Point p1, Point p2, Player player);` Resize the specified Zown to the new bounding Points with the context of Player.
 * `boolean applyTemplate(World world, String name, ITemplate template);` Applies a Template to a Zown, overwriting any current Configuration on the Zown.
 * `boolean saveZownConfiguration(World world, String name);` Save this Zown and its Configuration to the database.
