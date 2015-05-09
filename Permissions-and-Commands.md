@@ -53,3 +53,32 @@ View settings, flags, users, etc for the zown specified. If a specific zown is n
 The message players receive when entering / leaving the zown or when they try to enter a zown they are restricted from entering. (Leave the message blank to remove the message)
 * Permission:	`zown.zown.message`
 * Command:	`/zown message <zown> <welcome | farewell | restrictentry> "<message>"`
+
+## Zown SubGroup Management
+Add all management permissions using `zown.zown.management.*` and DENY individually or ALLOW by adding each individually. 
+
+### create
+Creates a new zown with the given name using the current selection points from the wand or the points specified. (Zown properties will be assigned based on the default template assigned in the zown.cfg config file. Alternate templates can be designated by zown administrators.)
+* Permission:	`zown.zown.create`
+* Command:	`/zown create <zown name> x1 y1 z1 x2 y2 z2`
+* Command:	`/zown create <zown name> [template] x1 y1 z1 x2 y2 z2`
+
+### expand
+Sets the y-coordinate of the specified zown to the world defined maximums (usually floor(0) to ceiling(255))
+* Permission:	`zown.zown.expand`
+* Command:	`/zown expand <zown name>`
+
+### delete
+Deletes the specified zown if the requester is the owner.
+* Permission:	`zown.zown.delete`
+* Command:	`/zown delete <zown name>`
+
+### rename
+Sets a new name for the specified zown
+* Permission:	`zown.zown.rename`
+* Command:	`/zown rename <zown name> <new zown name>`
+
+### editpoints
+Modifies the existing xyz coordinates of the named zown to the newly specified coordinates
+* Permission:	`zown.zown.editpoints`
+* Command:	`/zown editpoints <zown name> <new x1 y1 z1 x2 y2 z2>`
