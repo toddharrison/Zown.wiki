@@ -156,11 +156,11 @@ Add all exception permissions using `zown.zown.exception.*` and DENY individuall
 
 #### Shortcodes:
 Shortcut groups for exceptions that allow entry of many different “like” items at one time.
+* minecraft:vehicles (minecarts and all variants, boats)
 > * Door (doors, gates, trap doors)
 > * Redstone (buttons, plates, levers, repeaters, comparators)
 > * Container (chests, hoppers, stoves, dispensers, droppers, jukebox, armor stands, brewing stand, beacon)
 > * Utility (workbench, bed, cauldron, note block, enchantment table, daylight sensor, anvil)
-* minecraft:vehicles (minecarts and all variants, boats)
 > * Hanging (painting, item frame, banners, signs)
 > * Living (players/pets (future trade options here), hostile mobs, animals, villagers)
 > * Other?: tnt, cake, crops, flower pot, tripwire hook
