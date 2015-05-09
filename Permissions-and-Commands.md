@@ -31,7 +31,7 @@ Allows admins to place command restrictions that only apply when in the zown
 > * Permission:	`zown.admin.limit.size`
 > * Command:	TBD
 
-## Zown Group
+## Zown Group Commands
 Add all zown and zown subgroup permissions using `zown.zown.*` and DENY individually or ALLOW by adding each individually.
 
 ### list
@@ -48,7 +48,6 @@ View settings, flags, users, etc for the zown specified. If a specific zown is n
 > A boundary visible to the requester will appear around the 2D perimeter of the named zown for x (config set) seconds. If no zown name is specified, the zown the requestor is in will be shown.
 > * Permission:	`zown.zown.show`
 > * Command:	`/zown show <zown name>`
-
 
 ### flag
 Flags are settings that usually influence a non-members ability to modify or interact within the zown including mob interactions.
@@ -92,7 +91,7 @@ The message players receive when entering / leaving the zown or when they try to
 * Permission:	`zown.zown.message`
 * Command:	`/zown message <zown> <welcome | farewell | restrictentry> "<message>"`
 
-## Zown SubGroup Management
+## Zown SubGroup Management Commands
 Add all management permissions using `zown.zown.management.*` and DENY individually or ALLOW by adding each individually. 
 
 ### create
@@ -121,7 +120,7 @@ Modifies the existing xyz coordinates of the named zown to the newly specified c
 * Permission:	`zown.zown.editpoints`
 * Command:	`/zown editpoints <zown name> <new x1 y1 z1 x2 y2 z2>`
 
-## Zown SubGroup Player
+## Zown SubGroup Player Commands
 Add all player permissions using `zown.zown.player.*` and DENY individually or ALLOW by adding each individually. 
 **Note:** Players must currently be online to be added and adding groups is not yet supported functionality.
 
