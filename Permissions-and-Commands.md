@@ -131,6 +131,7 @@ Modifies the existing xyz coordinates of the named zown to the newly specified c
 
 ## Zown SubGroup Player Commands
 To allow all permissions in this group use: `zown.zown.player.*` 
+
 **Note:** Players must currently be online to be added and adding groups is not yet supported functionality.
 
 ### owner
