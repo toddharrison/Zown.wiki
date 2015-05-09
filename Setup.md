@@ -7,4 +7,4 @@ Place the zown-<version>.jar into the server’s plugin folder. When loaded, the
 * zown_template.xml
   * Data store for all of the templates created on the server.
 
-See [tutorial](tutorial) documents for additional setup details.
+See [tutorial](Tutorial) documents for additional setup details.
