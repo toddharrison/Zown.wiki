@@ -28,12 +28,3 @@ The universal template will be used in any world where a default template is not
 Default world templates are used in a world when a zown is created and no template is specified. The default can be overridden by providing a template or later setting the zown to not have a template.
 
 `world.<world_domain>.template.default=<template>`
-
-### Future Features
-
-> * Wand = golden_hoe
-> * Player Zown Total Limit = 1 (per world_domain)
-> * Player Zown Size Limit = 1000 (blocks per zown)
-> * Show Duration (in seconds) = 180
-> * Heal Delay
-> * Heal Power
