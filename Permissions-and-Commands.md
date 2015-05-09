@@ -8,7 +8,9 @@
 * [Zown SubGroup Exception Commands](#zown-subgroup-exception-commands)
 * [Template Group Commands](#template-group-commands)
 * [Wand Group Commands](#wand-group-commands)
+
 -----
+
 ## Super Override Permissions
 The following permissions provide varying levels of administrator overrides where restrictions set would otherwise prevent access or modification.
 
