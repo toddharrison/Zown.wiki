@@ -1,4 +1,4 @@
-**Note:** Commands entered from the console typically require an additional <world_DOMAIN> designator inserted before the <zown name> designation. Templates are the exception since they are universal.
+**Note:** Commands entered from the console typically require an additional `<world_DOMAIN>` designator inserted before the `<zown name>` designation. Templates are the exception since they are universal.
 
 ## Super Override Permissions
 The following permissions provide varying levels of administrator overrides where restrictions set would otherwise prevent access or modification.
@@ -30,3 +30,27 @@ Allows admins to place command restrictions that only apply when in the zown
 > Toggles restriction on/off and designates the total size in blocks a zown can have if true. Default is 1000.
 > * Permission:	`zown.admin.limit.size`
 > * Command:	TBD
+
+## Zown Group
+Add all zown and zown subgroup permissions using `zown.zown.*` and DENY individually or ALLOW by adding each individually.
+
+### list
+List of zowns the specified player is a member of. No designated player defaults to the requester. Currently lists all server zowns with no player filter.
+* Permission:	`zown.zown.list`
+* Command:	`/zown list <player>`
+
+### info
+View settings, flags, users, etc for the zown specified. If a specific zown is not indicated, the zown the requestor is located in will be returned.
+* Permission:	`zown.zown.info`
+* Command:	`/zown info <zown name>`
+
+### show
+A boundary visible to the requester will appear around the 2D perimeter of the named zown for x (config set) seconds. If no zown name is specified, the zown the requestor is in will be shown.
+* Permission:	`zown.zown.show`
+* Command:	`/zown show <zown name>`
+
+### message
+The message players receive when entering / leaving the zown or when they try to enter a zown they are restricted from entering. (Leave the message blank to remove the message)
+* Permission:	`zown.zown.message`
+* Command:	`/zown message <zown> <welcome | farewell | restrictentry> "<message>"`
+
