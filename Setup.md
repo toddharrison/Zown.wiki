@@ -17,17 +17,17 @@ Zown allows for definition of world-specific player and server regions where rul
 ### Log Level
 Set the level of the logs for the Zown plugin. Options are: off, fatal, error, warn, info, debug, trace, all
 
-`log.level=debug`
+`log.level=<level>`
 
 ### Universal Template
 The universal template will be used in any world where a default template is not defined. If the universal template is not set then no template will be used by default.
 
-`universal.template.default=universal_template`
+`universal.template.default=<template>`
 
 ### Default World Template
 Default world templates are used in a world when a zown is created and no template is specified. The default can be overridden by providing a template or later setting the zown to not have a template.
 
-`world.<world_domain>.template.default=world_template`
+`world.<world_domain>.template.default=<template>`
 
 ### Future Features
 
