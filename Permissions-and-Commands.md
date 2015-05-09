@@ -19,7 +19,7 @@ Allows the admin to set the flags owners should have access to modifying on the 
 ### restrictcommand
 Allows admins to place command restrictions that only apply when in the zown
 * Permission:	`zown.admin.restrictcommand`
-* Command:	`/zown restrictcommand <zown name></command>`
+* Command:	`/zown restrictcommand <zown name> /<command>`
 
 > ### limit zowns
 > Toggles restriction on/off and designates the total number of zowns a player can have per world_domain if true. Default is 1.
