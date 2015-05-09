@@ -27,7 +27,7 @@ The universal template will be used in any world where a default template is not
 ### Default World Template
 Default world templates are used in a world when a zown is created and no template is specified. The default can be overridden by providing a template or later setting the zown to not have a template.
 
-`world.**foo**.template.default=world_template`
+`world.<world_domain>.template.default=world_template`
 
 ### Future Features
 
