@@ -239,3 +239,36 @@ Allows admins to place command restrictions that only apply when in the zown
 > Produces a list of zowns assigned the designated template.
 > * Permission: 	`zown.template.assigned`
 > * Command:	`/zown template assigned <template name>`
+
+> ## Wand Group Commands
+> Add all wand commands using `zown.wand.*` and DENY individually or ALLOW by adding each individually. By default the wand is in the off mode and will return to the off mode when the user logs off. ( or after a set time?)
+> 
+> ### wand info
+> Sets the wand to use the info command to show info on for the zown of a block that is tapped.
+> * Permission:	`zown.wand.info`
+> * Command:	`/zown wand info`
+> 
+> ### wand show
+> Sets the wand to use the show command to highlight nearby zown walls to a block that is tapped.
+> * Permission:	`zown.wand.show`
+> * Command:	`/zown wand show`
+> 
+> ### wand select
+> Sets the wand to print to screen and store points that are tapped with the wand. The last two points selected are used with the create command to make a new zown.
+> * Permission:	`zown.wand.select`
+> * Command:	`/zown wand select`
+> 
+> ### wand edit
+> Sets the wand to edit the walls of the zown (if permissions allow). First select a point on the side to edit, then select a point to expand or contract that side. Or, select a corner to modify two sides at one time. Only works to edit walls.
+> * Permission:	`zown.wand.edit`
+> * Command:	`/zown wand edit`
+> 
+> ### wand editall
+> Sets the wand to edit the walls of the zown (if permissions allow). First select a point on the side to edit, then select a point to expand or contract that side. Or, select a corner to modify two sides at one time. Works on walls,floors and ceilings.
+> * Permission:	`zown.wand.edit.all`
+> * Command:	`/zown wand editall`
+> 
+> ### wand off
+> Clears the wand of all modes.
+> * Permission:	`zown.wand.off`
+> * Command:	`/zown wand off`
