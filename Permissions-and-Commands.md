@@ -8,7 +8,7 @@
 * [Zown SubGroup Exception Commands](#zown-subgroup-exception-commands)
 * [Template Group Commands](#template-group-commands)
 * [Wand Group Commands](#wand-group-commands)
-
+-----
 ## Super Override Permissions
 The following permissions provide varying levels of administrator overrides where restrictions set would otherwise prevent access or modification.
 
@@ -16,7 +16,7 @@ The following permissions provide varying levels of administrator overrides wher
 * `zown.admin.edit`: Allows modifications to zown configurations and settings
 * `zown.admin.*`: Allows both edit and view access
 * `zown.*`: Complete access to all zown commands, and ability to modify and override of all restrictions to edit or access established zowns.
-
+-----
 ## Admin Group Commands
 To allow all permissions in this group use:  `zown.admin.*`
 
