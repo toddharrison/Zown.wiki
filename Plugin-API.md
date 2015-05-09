@@ -22,5 +22,9 @@ Zown is not currently hosted anywhere, so you will have to manually add it to yo
 ### Template Manager
 `ZownPlugin.getTemplateManager()`
 
+The template manager lets you manage and retrieve the templates that exist in Zown. Templates are universal and span all worlds, and their names must be unique.
+
 ### Zown Manager
 `ZownPlugin.getZownManager()`
+
+The zown manager lets you manage and retrieve the zowns that exist in a particular world. Zowns must have a unique name within that world.
