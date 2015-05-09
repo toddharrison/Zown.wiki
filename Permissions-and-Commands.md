@@ -44,13 +44,12 @@ View settings, flags, users, etc for the zown specified. If a specific zown is n
 * Permission:	`zown.zown.info`
 * Command:	`/zown info <zown name>`
 
-### show
-A boundary visible to the requester will appear around the 2D perimeter of the named zown for x (config set) seconds. If no zown name is specified, the zown the requestor is in will be shown.
-* Permission:	`zown.zown.show`
-* Command:	`/zown show <zown name>`
+> ### show
+> A boundary visible to the requester will appear around the 2D perimeter of the named zown for x (config set) seconds. If no zown name is specified, the zown the requestor is in will be shown.
+> * Permission:	`zown.zown.show`
+> * Command:	`/zown show <zown name>`
 
 ### message
 The message players receive when entering / leaving the zown or when they try to enter a zown they are restricted from entering. (Leave the message blank to remove the message)
 * Permission:	`zown.zown.message`
 * Command:	`/zown message <zown> <welcome | farewell | restrictentry> "<message>"`
-
