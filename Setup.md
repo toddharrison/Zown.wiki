@@ -1,4 +1,4 @@
-Place the zown-<version>.jar into the server’s plugin folder. When loaded, the following files will be created in the server directory (assuming XML database for Canary):
+Place the zown-_version_.jar into the server’s plugin folder. When loaded, the following files will be created in the server directory (assuming XML database for Canary):
 
 * zown.cfg
   * Contains configuration setup for Zown, such as logging level and default templates to use for zown creation.
