@@ -240,9 +240,9 @@ Allows admins to place command restrictions that only apply when in the zown
 > * Permission: 	`zown.template.assigned`
 > * Command:	`/zown template assigned <template name>`
 
-> ## Wand Group Commands
-> Add all wand commands using `zown.wand.*` and DENY individually or ALLOW by adding each individually. By default the wand is in the off mode and will return to the off mode when the user logs off. ( or after a set time?)
-> 
+## Wand Group Commands
+Add all wand commands using `zown.wand.*` and DENY individually or ALLOW by adding each individually. By default the wand is in the off mode and will return to the off mode when the user logs off. ( or after a set time?)
+
 > ### wand info
 > Sets the wand to use the info command to show info on for the zown of a block that is tapped.
 > * Permission:	`zown.wand.info`
