@@ -11,4 +11,5 @@ Zown is designed to be a world management system that allows server administrato
 * [Bugs and Enhancements](bugs and enhancements)
 
 -----
-* [Tutorial](tutorial)
+* [Admin Tutorial](admin tutorial)
+* [Player Tutorial](player tutorial)
