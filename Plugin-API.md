@@ -9,7 +9,7 @@ In the Canary.inf file in your plugin, add the following:
 In your pom.xml add the following dependency:
 
     <dependency>
-        <groupId>com.eharrison.canary</groupId>
+        <groupId>com.goodformentertainment.canary</groupId>
         <artifactId>zown</artifactId>
         <version>0.0.1</version>
         <scope>provided</scope>
@@ -23,10 +23,10 @@ Using the Zown API involves getting the template and zown managers from the plug
 
 ### Important Classes / Interfaces
 
-`com.eharrison.canary.zown`
+`com.goodformentertainment.canary.zown`
 * `ZownPlugin` For static methods to get template and zown managers.
 
-`com.eharrison.canary.zown.api`
+`com.goodformentertainment.canary.zown.api`
 * `IConfigurable` Classes which implement IConfigurable contain an IConfiguration.
 * `IConfiguration` A Configuration is a composition object that contains configuration information. This Configuration includes things like owner permissions, flags, exclusions and command restrictions. Additionally, it implements Cloneable to make copies of this Configuration.
 * `ITemplate` A Template is a named object that contains a Configuration. It represents a reusable Configuration that may be shared by and inherited from many Zowns. A Template is aware of which Zowns inherit from it as well.
@@ -35,7 +35,7 @@ Using the Zown API involves getting the template and zown managers from the plug
 * `IZownManager` A ZownManager manages a Collection of Zowns.
 * `Point` A Point is a discrete block location within a World.
 
-`com.eharrison.canary.zown.api.hook`
+`com.goodformentertainment.canary.zown.api.hook`
 * `PlayerZownEntry`
 * `PlayerZownExit`
 * `ZownCreated`
