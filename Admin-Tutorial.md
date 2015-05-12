@@ -11,7 +11,7 @@ A new, top-level zown will be automatically created in the zown.xml for each wor
 ## Configuration
 
 Plugin configurations can be found in the Zown.cfg file of your server config directory.
-logging: Set at XXX by default. Full logging of plugin messages can be enabled using XXX as the setting. Useful if you plan to do a lot of direct database edits. It will tell you specifically which records are returning invalid data.
+logging: Set at info by default. Full logging of plugin messages can be enabled using debug as the setting. Useful if you plan to do a lot of direct database edits. It will tell you specifically which records are returning invalid data.
 
 * **Universal Template:** Sets one template that all worlds and domains will use as a default template to start from when a user issues the zown create command. By default, this is set as template null, thus providing a blank zown with no template. 
 * **World_Domain Defined Templates:** Overrides the Universal Template designated. Here you can designate the use of different templates by world and domain. It will be the default when a user creates a new zown.
