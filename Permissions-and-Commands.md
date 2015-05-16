@@ -26,7 +26,7 @@ The following permissions provide varying levels of administrator overrides wher
 -----
 
 ## Admin Group Commands
-To allow all permissions in this group use:  `zown.admin.*`. Additional admin commands are documented below.
+To allow all permissions in this group use:  `zown.admin.*`. Additional admin commands are documented in the non-admin sections below.
 
 ### flagaccess
 Allows the admin to set the flags owners should have access to modifying on the zown.
@@ -70,7 +70,7 @@ View settings, flags, users, etc for the zown specified. If a specific zown is n
 
 ### flag
 Flags are settings that usually influence a non-members ability to modify or interact within the zown including mob interactions.
-* Permission: 	`zown.zown.flag`
+* Permission: 	`zown.zown.flag`, `zown.admin.flag`
 * Command: 	`/zown flag <zown name> <flag>:allow/deny`
 
 #### Flag Values
@@ -107,7 +107,7 @@ Flags are settings that usually influence a non-members ability to modify or int
 
 ### message
 The message players receive when entering / leaving the zown or when they try to enter a zown they are restricted from entering. (Leave the message blank to remove the message)
-* Permission:	`zown.zown.message`
+* Permission:	`zown.zown.message`, `zown.admin.message`
 * Command:	`/zown message <zown> <welcome | farewell | restrictentry> "<message>"`
 
 -----
@@ -117,28 +117,28 @@ To allow all permissions in this group use: `zown.zown.management.*`
 
 ### create
 Creates a new zown with the given name using the current selection points from the wand or the points specified. Zown properties will be assigned based on the default template assigned in the zown.cfg config file. Alternate templates can be designated by zown administrators.
-* Permission:	`zown.zown.create`
+* Permission:	`zown.zown.manage.create`, `zown.admin.manage.create`
 * Command:	`/zown create <zown name> x1 y1 z1 x2 y2 z2`
 * Admin Command:	`/zown create <zown name> [template] x1 y1 z1 x2 y2 z2`
 
 ### expand
 Sets the y-coordinate of the specified zown to the world defined maximums (usually floor(0) to ceiling(255))
-* Permission:	`zown.zown.expand`
+* Permission:	`zown.zown.manage.expand`, `zown.admin.manage.resize`
 * Command:	`/zown expand <zown name>`
 
 ### delete
 Deletes the specified zown if the requester is the owner.
-* Permission:	`zown.zown.delete`
+* Permission:	`zown.zown.manage.delete`, `zown.admin.manage.delete`
 * Command:	`/zown delete <zown name>`
 
 ### rename
 Sets a new name for the specified zown
-* Permission:	`zown.zown.rename`
+* Permission:	`zown.zown.manage.rename`, `zown.admin.manage.rename`
 * Command:	`/zown rename <zown name> <new zown name>`
 
 ### editpoints
 Modifies the existing xyz coordinates of the named zown to the newly specified coordinates
-* Permission:	`zown.zown.editpoints`
+* Permission:	`zown.zown.manage.editpoints`, `zown.admin.manage.resize`
 * Command:	`/zown editpoints <zown name> <new x1 y1 z1 x2 y2 z2>`
 
 -----
@@ -146,16 +146,16 @@ Modifies the existing xyz coordinates of the named zown to the newly specified c
 ## Zown SubGroup Player Commands
 To allow all permissions in this group use: `zown.zown.player.*` 
 
-**Note:** Players must currently be online to be added and adding groups is not yet supported functionality.
+**Note:** Players must currently be online to be added and adding groups is not yet supported functionality. We will continue to work on this to improve.
 
 ### owner
 Add players or groups with the ability to use and modify the zown properties and roles. (Caution! This includes delete and removing other owners!)
-* Permission: `zown.zown.player.owner`
+* Permission: `zown.zown.player.owner`, `zown.admin.player.owner`
 * Command: `/zown owner <zown name> add/remove <playername>`
 
 ### member
 Add players or groups that can access and use the zown area.
-* Permission: `zown.zown.player.member`
+* Permission: `zown.zown.player.member`, `zown.admin.player.member`
 * Command: `/zown member <zown name> add/remove <playername>`
 
 -----
