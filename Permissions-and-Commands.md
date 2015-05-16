@@ -26,7 +26,7 @@ The following permissions provide varying levels of administrator overrides wher
 -----
 
 ## Admin Group Commands
-To allow all permissions in this group use:  `zown.admin.*`
+To allow all permissions in this group use:  `zown.admin.*`. Additional admin commands are documented below.
 
 ### flagaccess
 Allows the admin to set the flags owners should have access to modifying on the zown.
