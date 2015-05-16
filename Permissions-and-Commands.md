@@ -19,10 +19,9 @@
 ## Super Override Permissions
 The following permissions provide varying levels of administrator overrides where restrictions set would otherwise prevent access or modification.
 
-* `zown.admin.view`: No access to modify the zown but flag restrictions that prevent entry or interaction will have no effect
-* `zown.admin.edit`: Allows modifications to zown configurations and settings
-* `zown.admin.*`: Allows both edit and view access
-* `zown.*`: Complete access to all zown commands, and ability to modify and override of all restrictions to edit or access established zowns.
+* `zown.admin.mod`: Allows unrestricted entry and block interact for all zowns
+* `zown.admin.*`: Unrestricted management of all zowns, excludes template commands
+* `zown.*`: Complete access to all zown commands, and ability to modify and override of all restrictions to edit or access established zowns
 
 -----
 
