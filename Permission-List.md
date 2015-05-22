@@ -10,6 +10,7 @@
 * zown.admin.player.owner
 * zown.admin.restrictcommand
 * zown.template.apply
+* zown.template.copy
 * zown.template.create
 * zown.template.delete
 * zown.template.exception.build
