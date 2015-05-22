@@ -73,7 +73,7 @@ Flags are settings that usually influence a non-members ability to modify or int
 * Permission: 	`zown.zown.flag`, `zown.admin.flag`
 * Command: 	`/zown flag <zown name> <flag>:allow/deny`
 
-[View Flag values](flags)
+[View Flag values](Flags)
 
 ### message
 The message players receive when entering / leaving the zown or when they try to enter a zown they are restricted from entering. (Leave the message blank to remove the message)
