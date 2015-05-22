@@ -16,7 +16,7 @@
 * playerimmune
   * allow = No environmental player damage is taken (lava, fall, etc)
   * deny = Players take damage like normal and can die
-* pvp
+* pvp (note: flag behavior is dependent on world config pvp setting = true)
   * allow = Allows player vs. player damage
   * deny = Players may not attack one another
 * hostilecombat
