@@ -48,6 +48,7 @@ The template manager lets you manage and retrieve the templates that exist in Zo
 
 * `Collection<? extends ITemplate> getTemplates();` Get a Collection of all of the registered Templates in this manager.
 * `ITemplate getTemplate(String name);` Get a Template by name that is registered in this manager.
+* `ITemplate copyTemplate(String fromTemplate, String name);` Copies an existing Template to a new Template.
 * `ITemplate createTemplate(String name);` Creates a new Template in this manager.
 * `boolean removeTemplate(String name);` Removes a Template from this manager.
 * `boolean renameTemplate(String oldName, String newName);` Renames a Template in this manager.
