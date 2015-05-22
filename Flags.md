@@ -14,8 +14,14 @@
   * allow = Fire follows normal spreading behavior
   * deny = Fire will not burn near by flammable objects and spread beyond the block it is on
 * playerimmune
-  * allow = No player damage is taken
+  * allow = No environmental player damage is taken (lava, fall, etc)
   * deny = Players take damage like normal and can die
+* pvp
+  * allow = Allows player vs. player damage
+  * deny = Players may not attack one another
+* hostilecombat
+  * allow = Allows mobs and players to attack each other.
+  * deny = Prohibits players and mobs from attacking each other.
 * villagerimmune
   * allow = Villagers cannot be damaged
   * deny = Villagers take normal damage
