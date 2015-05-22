@@ -73,37 +73,7 @@ Flags are settings that usually influence a non-members ability to modify or int
 * Permission: 	`zown.zown.flag`, `zown.admin.flag`
 * Command: 	`/zown flag <zown name> <flag>:allow/deny`
 
-#### Flag Values
-* playerclaim
-  * allow = anyone can create a zown within this flagged zown
-  * deny = only members/owners can create zowns within this zown
-* build
-  * allow = Anyone is permitted to build in the zown
-  * deny = Only members can place/destroy blocks/entities (includes explosions, liquids, fire)
-* interact
-  * allow = Anyone is permitted to use/modify entities and block entities
-  * deny = Only members can use/modify entities and block entities that have interactions
-* flow
-  * allow = Placed liquids (water/lava) follow default behavior
-  * deny = Placed liquids will not flow
-* firespread
-  * allow = Fire follows normal spreading behavior
-  * deny = Fire will not burn near by flammable objects and spread beyond the block it is on
-* playerimmune
-  * allow = No player damage is taken
-  * deny = Players take damage like normal and can die
-* villagerimmune
-  * allow = Villagers cannot be damaged
-  * deny = Villagers take normal damage
-* animalimmune
-  * allow = Animals cannot be damaged
-  * deny = Normal animal damage
-* hostilepermit
-  * allow = Hostile mobs can spawn and enter
-  * deny = Hostile mobs cannot spawn and are removed when they attempt to enter
-* passivepermit
-  * allow = Animals and villagers can spawn and enter
-  * deny = Animals and villagers cannot spawn and are stopped from entering
+[View Flag values](flags)
 
 ### message
 The message players receive when entering / leaving the zown or when they try to enter a zown they are restricted from entering. (Leave the message blank to remove the message)
