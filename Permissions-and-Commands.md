@@ -211,6 +211,11 @@ Will show the flag settings for the specified template
 * Permission:	`zown.template.info`
 * Command:	`/zown template info <template name>`
 
+### template copy
+Creates a copy of an existing template with the designated name.
+* Permission: 	`zown.template.copy`
+* Command: 	`/zown template copy <from template name> <template name>`
+
 ### template create
 Creates a new blank template with the designated name.
 * Permission: 	`zown.template.create`
