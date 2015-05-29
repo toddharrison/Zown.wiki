@@ -66,6 +66,7 @@ View settings, flags, users, etc for the zown specified. If a specific zown is n
 ### show
 A boundary visible to the requester will appear around the 2D perimeter of the named zown for 10 seconds.
 > If no zown name is specified, the zown the requestor is in will be shown.
+
 * Permission:	`zown.zown.show`
 * Command:	`/zown show <zown name>`
 
