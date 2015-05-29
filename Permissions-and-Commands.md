@@ -139,15 +139,15 @@ Exceptions are considered a more advanced setting that allow for very fine grain
 
 **NOTE:** These can be entered from the back end but command structure isn’t implemented yet.
 
-> ### exception build
-> List individual blocks/entities that non-members of zowns can or cannot place depending on the flag setting for > “build”. Player access to set exceptions of this type is determined by flag access to “build”.
-> * Permission:	`zown.zown.exception.build`
-> * Command:	`/zown exception build <zown> <block | entity> minecraft:<name>`
+### exception place
+List individual blocks/entities that non-members of zowns can or cannot place depending on the flag setting for “build”. Player access to set exceptions of this type is determined by flag access to “build”.
+* Permission:	`zown.zown.exception.place`
+* Command:	`/zown placeexception <zown> <add | remove> minecraft:<exception>`
 
-> ### exception interact
-> List individual blocks/entities that non-members of zowns can or cannot interact with depending on the flag setting for “interact”. Player access to set exceptions of this type is determined by flag access to “interact”.
-> * Permission:	`zown.zown.exception.interact`
-> * Command:	`/zown exception interact <zown> <block | entity> minecraft:<name>`
+### exception interact
+List individual blocks/entities that non-members of zowns can or cannot interact with depending on the flag setting for “interact”. Player access to set exceptions of this type is determined by flag access to “interact”.
+* Permission:	`zown.zown.exception.interact`
+* Command:	`/zown interactexception <zown> <add | remove> minecraft:<exception>`
 
 > ### exception playerenter
 > List of players or groups that are not allowed to enter the zown.
@@ -223,15 +223,15 @@ Allows admins to place command restrictions that only apply when in the zown
 * Permission:	`zown.template.restrictcommand`
 * Command:	`/zown template restrictcommand <template> /<command>`
 
-> ### template exception build
-> List individual blocks/entities that non-members of zowns can or cannot place depending on the flag setting for “build”. Player access to set exceptions of this type is determined by flag access to “build”.
-> * Permission:	`zown.template.exception.build`
-> * Command:	`/zown template exception build <template> <block | entity> minecraft:<name>`
+### template exception place
+List individual blocks/entities that non-members of zowns can or cannot place depending on the flag setting for “build”. Player access to set exceptions of this type is determined by flag access to “build”.
+* Permission:	`zown.template.exception.place`
+* Command:	`/zown template placeexception <template> <add | remove> minecraft:<name>`
 
-> ### template exception interact
-> List individual blocks/entities that non-members of zowns can or cannot interact with depending on the flag setting for “interact”. Player access to set exceptions of this type is determined by flag access to “interact”.
-> * Permission:	`zown.template.exception.interact`
-> * Command:	`/zown template exception interact <template> <block | entity> minecraft:<name>`
+### template exception interact
+List individual blocks/entities that non-members of zowns can or cannot interact with depending on the flag setting for “interact”. Player access to set exceptions of this type is determined by flag access to “interact”.
+* Permission:	`zown.template.exception.interact`
+* Command:	`/zown template interactexception <template> <add | remove> minecraft:<name>`
 
 > ### template exception playerenter
 > List of players or groups that are not allowed to enter the zown.
