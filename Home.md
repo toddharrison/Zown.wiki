@@ -4,8 +4,6 @@ Zown also includes an optional template system to help organize and manage the i
 
 Through the template system, an administrator can push configuration changes to all associated zowns belonging to a template with one modification. A zown with an assigned template can also later be over-ridden if you decide you want a particular zown to differ slightly from the template.
 
-> Zown is currently in beta development and not yet ready for live environments. Although it should be unlikely at this point, development requirements could make database structure modifications necessary. Should the need arise release documentation will outline these modifications.
-
 > Line items marked like this are pending features planned for future releases.
 
 * [Features](features)
