@@ -4,6 +4,9 @@
 * build
   * allow = Anyone is permitted to build in the zown
   * deny = Only members can place/destroy blocks/entities (includes explosions, liquids, fire)
+* mobgrief
+  * allow = Allow mob griefing such as creeper explosions and enderman stealing blocks
+  * deny = Prevent mob-based explosions and damage of terrain
 * interact
   * allow = Anyone is permitted to use/modify entities and block entities
   * deny = Only members can use/modify entities and block entities that have interactions
